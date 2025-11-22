@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <title>Cadastro - Adote um Amigo</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CADASTRE-SE AQUI</h1>
+
+        <div class="icons">
+            <span class="cat">🐱</span>
+            <span class="dog">🐶</span>
+        </div>
+
+        <form id="cadastroForm">
+
+            <input type="text" id="nome" placeholder="Nome completo" required>
+            <input type="text" id="contato" placeholder="Celular ou e-mail" required>
+
+            <label>Data de nascimento:</label>
+            <div class="data-nasc">
+
+                <select required>
+                    <option value="">Dia</option>
+                    <!-- Dias 1 a 31 -->
+                    <script>
+                        for (let i = 1; i <= 31; i++) {
+                            document.write(`<option>${i}</option>`);
+                        }
+                    </script>
+                </select>
+
+                <select required>
+                    <option value="">Mês</option>
+                    <option>Janeiro</option>
+                    <option>Fevereiro</option>
+                    <option>Março</option>
+                    <option>Abril</option>
+                    <option>Maio</option>
+                    <option>Junho</option>
+                    <option>Julho</option>
+                    <option>Agosto</option>
+                    <option>Setembro</option>
+                    <option>Outubro</option>
+                    <option>Novembro</option>
+                    <option>Dezembro</option>
+                </select>
+
+                <select required>
+                    <option value="">Ano</option>
+                    <!-- Anos 2000–2009 -->
+                    <script>
+                        for (let ano = 2000; ano <= 2009; ano++) {
+                            document.write(`<option>${ano}</option>`);
+                        }
+                    </script>
+                </select>
+
+            </div>
+
+            <label>Gênero:</label>
+            <div class="genero">
+                <label><input type="radio" name="genero" value="F" required> F</label>
+                <label><input type="radio" name="genero" value="M"> M</label>
+                <label><input type="radio" name="genero" value="Outro"> Outro</label>
+            </div>
+
+            <button type="submit" class="btn">CADASTRAR</button>
+
+        </form>
+    </div>
+
+    <script>
+        // Quando o formulário for enviado
+        document.getElementById("cadastroForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // impede envio automático
+
+            alert("Cadastro realizado com sucesso! 🎉");
+
+            // Redireciona após a mensagem
+            window.location.href = "Adocao.html";
+        });
+    </script>
+
+</body>
+</html>

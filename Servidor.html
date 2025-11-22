@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="estilo.css">
+<script src="arquivo.js"></script>
+<title>PÁGINA DE LOGIN</title>
+
+<script>
+  // 🔒 Proteção: pede senha antes de mostrar a página
+  document.addEventListener("DOMContentLoaded", function() {
+    var senhaCorreta = "#Dezembro2008";
+    var senhaDigitada = prompt("Digite a senha para acessar a página:");
+    if (senhaDigitada !== senhaCorreta) {
+      alert("Senha incorreta! Acesso negado ❌");
+      // Fecha a aba ou redireciona
+      window.location.href = "about:blank";
+    }
+  });
+</script>
+
+</head>
+<body>
+    <fieldset>
+        <legend>Digite seu email para efetuar a pesquisa</legend>
+        
+        <p><label for='email'>Email</label>						
+        <input type="text" name="email"  id="email" /></p>				
+											
+        <center><input type="submit" name="pesquisar" title="pesquisar" value="Pesquisar"></center>
+    </fieldset>	
+</form>	
+</body>
+</html>

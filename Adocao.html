@@ -1,0 +1,315 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <title>AdotePet - Animais Disponíveis</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 20px;
+      }
+
+      h2 {
+        text-align: center;
+        font-size: 28px;
+        color: #333;
+      }
+
+      hr {
+        border: none;
+        border-top: 3px solid #ccc;
+        margin: 30px auto;
+        width: 80%;
+      }
+
+      .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        max-width: 1200px;
+        margin: auto;
+        justify-content: center;
+      }
+
+      .card {
+        display: flex;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        overflow: hidden;
+        align-items: center;
+        width: 100%;
+        max-width: 370px;
+        height: 230px;
+      }
+
+      .card img {
+        width: 160px;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px 0 0 8px;
+      }
+
+      .card-content {
+        padding: 15px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+      }
+
+      .category-date {
+        font-size: 12px;
+        color: #777;
+        margin-bottom: 5px;
+      }
+
+      .category {
+        font-weight: bold;
+        color: #2a9d8f;
+      }
+
+      .title {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #264653;
+      }
+
+      .btn-read-more {
+        align-self: flex-start;
+        background: #e76f51;
+        color: white;
+        padding: 8px 14px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+        text-decoration: none;
+      }
+
+      .btn-read-more:hover {
+        background: #d65a3a;
+      }
+
+      .mapa {
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      iframe {
+        border: none;
+        border-radius: 10px;
+        width: 90%;
+        height: 350px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      }
+
+      @media (max-width: 768px) {
+        .card {
+          flex-direction: column;
+          height: auto;
+          max-width: 100%;
+        }
+
+        .card img {
+          width: 100%;
+          height: 180px;
+          border-radius: 8px 8px 0 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header id="header" class="skel-layers-fixed">
+      <a href="#nav">Menu</a>
+    </header>
+
+    <nav id="nav">
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+
+    <section id="main" class="wrapper">
+      <div class="container">
+        <header>
+          <h2>Animais Disponíveis para Adoção</h2>
+          <hr />
+        </header>
+
+        <div class="card-container">
+          <!-- Primeiros 6 -->
+          <div class="card">
+            <img src="https://preview.redd.it/beautiful-black-cat-v0-tfgg06eq4n2e1.jpeg?width=640&crop=smart&auto=webp&s=25f10eeb0aa86477a0d922a638f7fad9623f8e00" alt="Luna">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Luna</span> • 2 anos
+              </div>
+              <div class="title">Dócil, vacinada e adora brincar com crianças.</div>
+              <a href="luna.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjE6WfZQlbHtABcy-1X_exiuEcjkKeF9dsyL7JD3lJYH-Ox_CAuDgq4WpNRPvPTxW1zQ&usqp=CAU"   alt="Theo">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Theo</span> • 1 ano e meio
+              </div>
+              <div class="title">Brincalhão, sociável e se dá bem com outros cães.</div>
+              <a href="theo.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://www.petz.com.br/blog/wp-content/uploads/2019/06/como-saber-a-idade-do-cachorro-1.jpg" alt="Maya">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Maya</span> • 3 anos
+              </div>
+              <div class="title">Calma, castrada e ideal para apartamento.</div>
+              <a href="maya.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://www.petz.com.br/blog/wp-content/uploads/2022/03/vira-lata-filhote-2.jpg" alt="Nina">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Nina</span> • 6 meses
+              </div>
+              <div class="title">Filhote carinhosa e cheia de energia.</div>
+              <a href="nina.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://jpimg.com.br/uploads/2023/07/14-racas-de-cachorro-para-familias-com-criancas.jpg" alt="Tobby">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Tobby</span> • 4 anos
+              </div>
+              <div class="title">Cão leal, adora passeios e está vacinado.</div>
+              <a href="tobby.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://static.todamateria.com.br/upload/sh/ut/shutterstock1411747946-cke.jpg" alt="Milo">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Milo</span> • 8 meses
+              </div>
+              <div class="title">Resgatado recentemente, é amoroso e esperto.</div>
+              <a href="milo.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <!-- Novos 6 -->
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnZhEI4XTZz3DbxnQOJPO7VkDc6H7XJ0OSbw&s" alt="Bela">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Bela</span> • 1 ano
+              </div>
+              <div class="title">Afetuosa, vacinada e se adapta bem em apartamentos.</div>
+              <a href="bela.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://love.doghero.com.br/wp-content/uploads/2018/12/golden-retriever-1.png" alt="Chico">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Chico</span> • 2 anos
+              </div>
+              <div class="title">Muito brincalhão, adora correr e precisa de espaço.</div>
+              <a href="chico.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://blog-static.petlove.com.br/wp-content/uploads/2020/10/Cachorro-filhote-Petlove-1.jpg" alt="Mel">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Mel</span> • 3 meses
+              </div>
+              <div class="title">Filhote fofa, precisa de muito amor e cuidados.</div>
+              <a href="mel.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://blog.cobasi.com.br/wp-content/uploads/2020/10/passaros-para-ter-em-casa-capa.png" alt="Fred">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Fred</span> • 5 anos
+              </div>
+              <div class="title">Tranquilo e obediente, ótimo companheiro para idosos.</div>
+              <a href="fred.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/3e/0d/c7/3e0dc736eac22fab8d495a55b5e097b3.jpg" alt="Lili">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Lili</span> • 7 meses
+              </div>
+              <div class="title">Muito doce, sociável e se dá bem com gatos.</div>
+              <a href="lili.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUu22vJPSEt5zW4r8aixzbFDxWNDsFOQa7aQ&s" alt="Apolo">
+            <div class="card-content">
+              <div class="category-date">
+                <span class="category">Apolo</span> • 1 ano e 3 meses
+              </div>
+              <div class="title">Cheio de energia, precisa de família ativa e amorosa.</div>
+              <a href="apolo.html" class="btn-read-more">Adotar</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Geolocalização -->
+        <div class="mapa">
+          <h2>Localização da ONG Cão que Mia 🐾</h2>
+          <p>Rua Marco Aurélio de Lucca, 2151 - Bairro Progresso, Franca - SP</p>
+          <iframe 
+            src="https://www.google.com/maps?q=Rua+Marco+Aurélio+de+Lucca,+2151,+Progresso,+Franca,+SP&output=embed"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <div class="inner">
+        <ul class="icons">
+          <li><a href="#" class="icon fa-facebook"><span class="label">Facebook</span></a></li>
+          <li><a href="#" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
+          <li><a href="#" class="icon fa-instagram"><span class="label">Instagram</span></a></li>
+          <li><a href="#" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/skel.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <div class="copyright">
+			Desenvolvido por: lauany.jeronimo@etec.sp.gov.br  
+		</div>
+  </body>
+</html>
